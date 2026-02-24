@@ -1,0 +1,560 @@
+{
+  "metadata": {
+    "title": "Algorithmic Compressibility of Dimensionless Physical Constants",
+    "author": "Judicael Brindel",
+    "orcid": "0009-0007-4590-9874",
+    "version": "2",
+    "date": "2026-02-24T15:21:36",
+    "seed": 42,
+    "N": 5000000,
+    "depth": 3,
+    "S_INF": 1000.0,
+    "weights": {
+      "W1": 1.0,
+      "W2": 0.8,
+      "W3": 0.5,
+      "W4": 0.3
+    },
+    "grammar": {
+      "constants": [
+        "pi",
+        "e",
+        "phi",
+        "sqrt2",
+        "sqrt3",
+        "sqrt5"
+      ],
+      "coeff_range": [
+        -50,
+        50
+      ],
+      "denom_range": [
+        1,
+        20
+      ],
+      "operations": [
+        "+",
+        "-",
+        "x",
+        "/",
+        "^",
+        "sqrt",
+        "log",
+        "exp"
+      ],
+      "max_depth": 3
+    },
+    "note": "JSON reconstructed from console output. best_matches not available in this version."
+  },
+  "results": {
+    "alpha_inv": {
+      "category": "physical",
+      "target": 137.035999084,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "mp_me": {
+      "category": "physical",
+      "target": 1836.15267343,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "mt_me": {
+      "category": "physical",
+      "target": 337711.0,
+      "n_1sigma": 11,
+      "p_1sigma": 2.38e-06,
+      "S_min_1sigma": 5.05,
+      "has_match": true
+    },
+    "mb_me": {
+      "category": "physical",
+      "target": 8185.9,
+      "n_1sigma": 175,
+      "p_1sigma": 3.79e-05,
+      "S_min_1sigma": 4.53,
+      "has_match": true
+    },
+    "mc_me": {
+      "category": "physical",
+      "target": 2394.2,
+      "n_1sigma": 1224,
+      "p_1sigma": 0.000265,
+      "S_min_1sigma": 4.2,
+      "has_match": true
+    },
+    "ms_me": {
+      "category": "physical",
+      "target": 182.5,
+      "n_1sigma": 16967,
+      "p_1sigma": 0.00367,
+      "S_min_1sigma": 3.68,
+      "has_match": true
+    },
+    "mtau_me": {
+      "category": "physical",
+      "target": 3477.23,
+      "n_1sigma": 3,
+      "p_1sigma": 6.49e-07,
+      "S_min_1sigma": 9.44,
+      "has_match": true
+    },
+    "mmu_me": {
+      "category": "physical",
+      "target": 206.768283,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "alphas": {
+      "category": "physical",
+      "target": 0.118,
+      "n_1sigma": 1011,
+      "p_1sigma": 0.000219,
+      "S_min_1sigma": 1.28,
+      "has_match": true
+    },
+    "sin2_thetaW": {
+      "category": "physical",
+      "target": 0.23122,
+      "n_1sigma": 6,
+      "p_1sigma": 1.3e-06,
+      "S_min_1sigma": 6.1,
+      "has_match": true
+    },
+    "me_mp": {
+      "category": "physical",
+      "target": 0.0005446170214876324,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "mmu_mp": {
+      "category": "physical",
+      "target": 0.11260952642557186,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "mtau_mp": {
+      "category": "physical",
+      "target": 1.89375864562744,
+      "n_1sigma": 374,
+      "p_1sigma": 8.09e-05,
+      "S_min_1sigma": 2.36,
+      "has_match": true
+    },
+    "mb_mp": {
+      "category": "physical",
+      "target": 4.45818047619561,
+      "n_1sigma": 9689,
+      "p_1sigma": 0.0021,
+      "S_min_1sigma": 2.3,
+      "has_match": true
+    },
+    "mc_mp": {
+      "category": "physical",
+      "target": 1.3039220728456893,
+      "n_1sigma": 4330,
+      "p_1sigma": 0.000937,
+      "S_min_1sigma": 1.94,
+      "has_match": true
+    },
+    "pi": {
+      "category": "mathematical",
+      "target": 3.141592653589793,
+      "n_1sigma": 75404,
+      "p_1sigma": 0.0163,
+      "S_min_1sigma": 1.3,
+      "has_match": true
+    },
+    "e_euler": {
+      "category": "mathematical",
+      "target": 2.718281828459045,
+      "n_1sigma": 76025,
+      "p_1sigma": 0.0165,
+      "S_min_1sigma": 1.3,
+      "has_match": true
+    },
+    "zeta3": {
+      "category": "mathematical",
+      "target": 1.2020569032,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "gamma_EM": {
+      "category": "mathematical",
+      "target": 0.5772156649,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "rand_01": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "rand_02": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 26,
+      "p_1sigma": 5.63e-06,
+      "S_min_1sigma": 6.54,
+      "has_match": true
+    },
+    "rand_03": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 12,
+      "p_1sigma": 2.6e-06,
+      "S_min_1sigma": 5.47,
+      "has_match": true
+    },
+    "rand_04": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "rand_05": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 1,
+      "p_1sigma": 2.16e-07,
+      "S_min_1sigma": 7.42,
+      "has_match": true
+    },
+    "rand_06": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 56,
+      "p_1sigma": 1.21e-05,
+      "S_min_1sigma": 5.48,
+      "has_match": true
+    },
+    "rand_07": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 437,
+      "p_1sigma": 9.46e-05,
+      "S_min_1sigma": 3.9,
+      "has_match": true
+    },
+    "rand_08": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 14,
+      "p_1sigma": 3.03e-06,
+      "S_min_1sigma": 5.47,
+      "has_match": true
+    },
+    "rand_09": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 594,
+      "p_1sigma": 0.000129,
+      "S_min_1sigma": 4.28,
+      "has_match": true
+    },
+    "rand_10": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "rand_11": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 10,
+      "p_1sigma": 2.16e-06,
+      "S_min_1sigma": 6.95,
+      "has_match": true
+    },
+    "rand_12": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 18,
+      "p_1sigma": 3.89e-06,
+      "S_min_1sigma": 6.41,
+      "has_match": true
+    },
+    "rand_13": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 3,
+      "p_1sigma": 6.49e-07,
+      "S_min_1sigma": 7.13,
+      "has_match": true
+    },
+    "rand_14": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 76,
+      "p_1sigma": 1.64e-05,
+      "S_min_1sigma": 4.58,
+      "has_match": true
+    },
+    "rand_15": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 12,
+      "p_1sigma": 2.6e-06,
+      "S_min_1sigma": 6.95,
+      "has_match": true
+    },
+    "rand_16": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 12,
+      "p_1sigma": 2.6e-06,
+      "S_min_1sigma": 4.78,
+      "has_match": true
+    },
+    "rand_17": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 94,
+      "p_1sigma": 2.03e-05,
+      "S_min_1sigma": 4.01,
+      "has_match": true
+    },
+    "rand_18": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 17,
+      "p_1sigma": 3.68e-06,
+      "S_min_1sigma": 6.87,
+      "has_match": true
+    },
+    "rand_19": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 22,
+      "p_1sigma": 4.76e-06,
+      "S_min_1sigma": 4.89,
+      "has_match": true
+    },
+    "rand_20": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 11,
+      "p_1sigma": 2.38e-06,
+      "S_min_1sigma": 4.64,
+      "has_match": true
+    },
+    "rand_21": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 0,
+      "p_1sigma": 0.0,
+      "S_min_1sigma": 1000.0,
+      "has_match": false
+    },
+    "rand_22": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 26,
+      "p_1sigma": 5.63e-06,
+      "S_min_1sigma": 5.94,
+      "has_match": true
+    },
+    "rand_23": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 88,
+      "p_1sigma": 1.9e-05,
+      "S_min_1sigma": 5.62,
+      "has_match": true
+    },
+    "rand_24": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 655,
+      "p_1sigma": 0.000142,
+      "S_min_1sigma": 4.17,
+      "has_match": true
+    },
+    "rand_25": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 9,
+      "p_1sigma": 1.95e-06,
+      "S_min_1sigma": 6.73,
+      "has_match": true
+    },
+    "rand_26": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 32,
+      "p_1sigma": 6.92e-06,
+      "S_min_1sigma": 6.3,
+      "has_match": true
+    },
+    "rand_27": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 93,
+      "p_1sigma": 2.01e-05,
+      "S_min_1sigma": 5.12,
+      "has_match": true
+    },
+    "rand_28": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 11,
+      "p_1sigma": 2.38e-06,
+      "S_min_1sigma": 6.22,
+      "has_match": true
+    },
+    "rand_29": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 675,
+      "p_1sigma": 0.000146,
+      "S_min_1sigma": 4.25,
+      "has_match": true
+    },
+    "rand_30": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 92,
+      "p_1sigma": 1.99e-05,
+      "S_min_1sigma": 5.8,
+      "has_match": true
+    },
+    "rand_31": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 10,
+      "p_1sigma": 2.16e-06,
+      "S_min_1sigma": 7.13,
+      "has_match": true
+    },
+    "rand_32": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 30,
+      "p_1sigma": 6.49e-06,
+      "S_min_1sigma": 6.54,
+      "has_match": true
+    },
+    "rand_33": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 36,
+      "p_1sigma": 7.79e-06,
+      "S_min_1sigma": 5.86,
+      "has_match": true
+    },
+    "rand_34": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 3,
+      "p_1sigma": 6.49e-07,
+      "S_min_1sigma": 7.49,
+      "has_match": true
+    },
+    "rand_35": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 38,
+      "p_1sigma": 8.22e-06,
+      "S_min_1sigma": 5.43,
+      "has_match": true
+    },
+    "rand_36": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 169,
+      "p_1sigma": 3.66e-05,
+      "S_min_1sigma": 4.57,
+      "has_match": true
+    },
+    "rand_37": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 4,
+      "p_1sigma": 8.66e-07,
+      "S_min_1sigma": 5.38,
+      "has_match": true
+    },
+    "rand_38": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 6,
+      "p_1sigma": 1.3e-06,
+      "S_min_1sigma": 6.02,
+      "has_match": true
+    },
+    "rand_39": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 33,
+      "p_1sigma": 7.14e-06,
+      "S_min_1sigma": 4.72,
+      "has_match": true
+    },
+    "rand_40": {
+      "category": "random",
+      "target": null,
+      "n_1sigma": 39,
+      "p_1sigma": 8.44e-06,
+      "S_min_1sigma": 5.54,
+      "has_match": true
+    }
+  },
+  "statistical_tests": {
+    "mannwhitney_physical_vs_random": {
+      "U": 268.0,
+      "p": 0.2754,
+      "n_physical": 15,
+      "n_random": 40,
+      "S_INF_used": 1000.0,
+      "alternative": "less",
+      "interpretation": "H0 not rejected (p = 0.2754 >= 0.01)"
+    },
+    "mannwhitney_physical_vs_mathematical": {
+      "U": 33.0,
+      "p": 0.6402,
+      "alternative": "less",
+      "interpretation": "H0 not rejected (p = 0.6402 >= 0.01)"
+    }
+  },
+  "descriptive_statistics": {
+    "physical": {
+      "n": 15,
+      "mean_S_min": 336.06,
+      "median_S_min": 5.05,
+      "no_match": 6
+    },
+    "mathematical": {
+      "n": 4,
+      "mean_S_min": 500.65,
+      "median_S_min": 500.65,
+      "no_match": 2
+    },
+    "random": {
+      "n": 40,
+      "mean_S_min": 105.11,
+      "median_S_min": 5.83,
+      "no_match": 4
+    }
+  }
+}
